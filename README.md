@@ -9,6 +9,12 @@
 | --- | --- |
 | [burn-sd-image](skills/burn-sd-image/) | Linux 下把镜像（`.img/.xz/.gz/.bz2/.zst/.zip`）烧录到 SD 卡/内存卡/USB 读卡器。含防写错盘闸门（系统盘/挂载/容量检查）与写后读回校验 |
 
+## 配置复现手册
+
+| 手册 | 适用场景 |
+| --- | --- |
+| [A7Z 嵌入式服务器](docs/a7z-embedded-server-setup.md) | 配置可无头启动的 Debian 设备。涵盖静态 IP、手机热点、代理、Tailscale、KDE/VNC、VS Code Remote‑SSH 和温度读取。可交给 AI agent 按参数表和验收清单复现 |
+
 ## 目录结构
 
 ```
@@ -19,6 +25,8 @@ zbh-skills/
 │       ├── scripts/           # 可执行工具脚本
 │       ├── references/        # 按需加载的详细资料
 │       └── local-notes.md     # 本机适配笔记（.gitignore 忽略，不提交）
+├── docs/                      # 可交给 AI agent 的配置复现手册
+│   └── a7z-embedded-server-setup.md
 ├── templates/
 │   └── SKILL.template.md      # 新技能骨架，复制即用
 ├── install.sh                 # 一键安装技能到 ~/.claude/skills/
